@@ -1,0 +1,30 @@
+{
+    "name": "acf/block-example",
+    "title": "Block: Example block",
+    "description": "Example Block Section",
+    "category": "deante",
+    "icon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='36' height='36' aria-hidden='true' focusable='false'><path d='M12 4 4 19h16L12 4zm0 3.2 5.5 10.3H12V7.2z'></path></svg>",
+    "apiVersion": 2,
+    "keywords": ["content", "custom", "example", "veyora"],
+    "acf": {
+	    "renderTemplate": "example.php",
+        "postTypes": ["page"]
+    },
+    "supports": {
+        "anchor": true,
+        "mode": false,
+        "align": false,
+        "multiple": true
+    },
+	"style": ["file:./example.css"],
+    "editorStyle": ["file:./example.css"],
+    "viewScript": ["example"],
+    "example": {
+        "attributes": {
+            "mode": "preview",
+            "data": {
+                "preview_image_help": "/blocks/example/preview/example.jpg"
+            }
+        }
+    }
+}
